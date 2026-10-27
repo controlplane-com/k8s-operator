@@ -421,16 +421,28 @@ spec:
                     properties:
                       apiserver:
                         type: boolean
+                      apiserverDrop:
+                        type: string
                       cadvisor:
                         type: boolean
+                      cadvisorDrop:
+                        type: string
                       coreDns:
                         type: boolean
+                      coreDnsDrop:
+                        type: string
                       kubeState:
                         type: boolean
+                      kubeStateDrop:
+                        type: string
                       kubelet:
                         type: boolean
+                      kubeletDrop:
+                        type: string
                       nodeExporter:
                         type: boolean
+                      nodeExporterDrop:
+                        type: string
                       scrapeAnnotated:
                         properties:
                           excludeNamespaces:
