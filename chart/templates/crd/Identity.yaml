@@ -17,6 +17,8 @@ spec:
             properties:
               cloudAccountLink:
                 type: string
+              inlinePolicy:
+                type: string
               policyRefs:
                 items:
                   type: string
