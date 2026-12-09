@@ -162,8 +162,6 @@ spec:
                             secretLink:
                               type: string
                           type: object
-                        keyExchange:
-                          type: string
                         minProtocolVersion:
                           type: string
                         serverCertificate:
