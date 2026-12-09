@@ -2,7 +2,7 @@ apiVersion: v2
 name: cpln-operator
 description: A Helm chart for the Control Plane Kubernetes Operator
 type: application
-version: 0.6.2
+version: 0.6.3
 
 maintainers:
   - name: Kyle Cupp

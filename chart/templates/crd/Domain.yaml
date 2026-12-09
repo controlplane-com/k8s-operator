@@ -143,6 +143,8 @@ spec:
                                 properties:
                                   cookie:
                                     type: string
+                                  header:
+                                    type: string
                                 type: object
                             type: object
                           workloadLink:
@@ -160,6 +162,8 @@ spec:
                             secretLink:
                               type: string
                           type: object
+                        keyExchange:
+                          type: string
                         minProtocolVersion:
                           type: string
                         serverCertificate:
